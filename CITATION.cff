@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Delay-aware robust tuning of digital cascaded PI control for a two-phase interleaved boost converter: code and data"
+authors:
+  - family-names: Kandar
+    given-names: Amrita
+    affiliation: "Delhi Technological University"
+  - family-names: Bhushan
+    given-names: Bharat
+    affiliation: "Delhi Technological University"
+  - family-names: Matta
+    given-names: Ankita
+    affiliation: "Delhi Technological University"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
