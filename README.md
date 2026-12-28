@@ -1,4 +1,4 @@
-# Delay-aware robust tuning of digital cascaded PI control for a two-phase interleaved boost converter
+# Delay-aware robust tuning of digital PI control for a two-phase interleaved boost converter
 
 Code and data for the journal article *Delay-Aware, Robustness-Aware Tuning of Digital Cascaded PI Control for a 1-kW Two-Phase Interleaved Boost Converter With Controller Hardware-in-the-Loop Validation* (A. Kandar, B. Bhushan, A. Matta, Delhi Technological University).
 
