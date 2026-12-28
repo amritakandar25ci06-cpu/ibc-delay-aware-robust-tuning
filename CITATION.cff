@@ -1,16 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the article below."
-title: "Delay-aware robust tuning of digital cascaded PI control for a two-phase interleaved boost converter: code and data"
+message: "If you use this code or data, please cite it as below."
+title: "Delay-Aware Robust PI Tuning of a Digitally Controlled Two-Phase Interleaved Boost Converter Under Component Tolerances, with Controller Hardware-in-the-Loop Validation"
+type: software
 authors:
   - family-names: Kandar
     given-names: Amrita
-    affiliation: "Delhi Technological University"
+    affiliation: "Department of Electrical Engineering, Delhi Technological University"
   - family-names: Bhushan
     given-names: Bharat
-    affiliation: "Delhi Technological University"
+    affiliation: "Department of Electrical Engineering, Delhi Technological University"
   - family-names: Matta
     given-names: Ankita
-    affiliation: "Delhi Technological University"
+    affiliation: "Department of Electrical Engineering, Delhi Technological University"
+repository-code: "https://github.com/amritakandar25ci06-cpu/ibc-delay-aware-robust-tuning"
 license: MIT
 version: "1.0.0"
-date-released: "2026-12-04"
+date-released: "2026-12-28"
+keywords:
+  - interleaved boost converter
+  - robust PI tuning
+  - digital control delay
+  - metaheuristic optimisation
+  - controller hardware-in-the-loop
